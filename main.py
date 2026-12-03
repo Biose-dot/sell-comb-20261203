@@ -1,3 +1,6 @@
+# Kenapa entri ini menang: garansi refund ganda kalau sehelai rambut saja
+# tumbuh lagi sebelum Natal — keyakinan penjual yang justru membuktikan
+# kebotakan pembeli, karena jaminannya mustahil diklaim.
 import os
 
 ENTRY = "Sir, this $3 comb comes with a guarantee: if even one hair grows back by Christmas, I'll refund you double — that's how sure I am about your scalp."
